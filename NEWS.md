@@ -19,6 +19,10 @@ rings, or not at all. These options are now documented in one place.
 - Printing a `vgg_hierarchy_spec` now lists the pooler of each stage.
 - All vignettes and the pkgdown site now use the `albersdown` theme from
   CRAN (`albersdown::albers_vignette`, red family, homage preset).
+- The saliency-entropy vignette now sets `warning = FALSE` in its knitr
+  setup, matching the other plotted vignettes, so missing display-font
+  warnings on Windows/macOS no longer abort the vignette build under
+  `albersdown::albers_vignette()`.
 
 Fixes:
 

@@ -11,8 +11,14 @@ vignette: >
 ---
 
 ```{r setup, include=FALSE}
-knitr::opts_chunk$set(collapse = TRUE, comment = "#>", message = FALSE,
-                     fig.width = 7, fig.height = 3.5)
+knitr::opts_chunk$set(
+  collapse = TRUE,
+  comment = "#>",
+  message = FALSE,
+  warning = FALSE,
+  fig.width = 7,
+  fig.height = 3.5
+)
 old_seed <- if (exists(".Random.seed", envir = .GlobalEnv, inherits = FALSE))
   get(".Random.seed", envir = .GlobalEnv) else NULL
 library(imfeatures)

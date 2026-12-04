@@ -2,6 +2,7 @@
 .Rhistory
 .RData
 .Ruserdata
+.Rlibs/
 patches/
 testcode/
 testdata/
